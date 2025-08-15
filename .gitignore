@@ -1,0 +1,23 @@
+# Dataset files
+*.csv
+creditcard.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.pkl
+models/*.pkl
+
+# Generated graphics
+model_graphics/
+*.png
+*.jpg
+*.pdf
+
+# Logs
+*.log
+
+# Environment files
+.env
