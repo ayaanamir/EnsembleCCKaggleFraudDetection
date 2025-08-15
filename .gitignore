@@ -19,5 +19,7 @@ model_graphics/
 # Logs
 *.log
 
+*.md
+
 # Environment files
 .env
